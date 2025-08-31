@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adminpanel</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <main class="container">
+        <div class="admin-container">
+            <h1>Adminpanel</h1>
+            <a href="./todo.html">Tillbaka till Todos</a>
+
+            <h2>Skapa ny användare med roll</h2>
+            <form id="createUserForm">
+                <input type="text" id="adminFirstName" placeholder="Förnamn" required>
+                <input type="text" id="adminLastName" placeholder="Efternamn" required>
+                <input type="email" id="adminEmail" placeholder="E-post" required>
+                <input type="password" id="adminPassword" placeholder="Lösenord" required>
+                <input type="text" id="adminRoleName" placeholder="Roll (t.ex. Admin, User)" required>
+                <button type="submit">Skapa användare</button>
+            </form>
+            <p id="adminMessage" class="message"></p>
+        </div>
+    </main>
+    <script type="module" src="./js/admin.js"></script>
+</body>
+</html>

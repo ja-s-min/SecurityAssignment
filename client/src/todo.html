@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Min Todo-lista</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <main class="container">
+        <div class="todo-container">
+            <h1>Min att-göra-lista</h1>
+            <a href="#" id="adminLink" style="display: none;">Admin-sida</a>
+            <button id="logoutButton" style="float: right;">Logga ut</button>
+
+            <form id="addTodoForm">
+                <input type="text" id="todoDescription" placeholder="Ny uppgift..." required>
+                <button type="submit">Lägg till</button>
+            </form>
+
+            <ul id="todoList">
+                </ul>
+        </div>
+    </main>
+    <script type="module" src="./js/todo.js"></script>
+</body>
+</html>
